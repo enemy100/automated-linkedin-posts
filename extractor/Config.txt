@@ -1,6 +1,6 @@
 [Rss]
 linux journal = ?
-linux.com = 2026-12-07T12:57:10
+linux.com = 2026-12-14T21:52:43
 red hat blog = ?
 ubuntu blog = 2026-12-10T09:49:45
 suse blog = 2026-10-05T15:11:40
