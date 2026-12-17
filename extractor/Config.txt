@@ -2,7 +2,7 @@
 linux journal = ?
 linux.com = 2026-12-14T21:52:43
 red hat blog = ?
-ubuntu blog = 2026-12-16T09:56:33
+ubuntu blog = 2026-12-17T07:57:26
 suse blog = 2026-10-05T15:11:40
 linux foundation = ?
 jenkins blog = ?
